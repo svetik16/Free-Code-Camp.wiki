@@ -1,0 +1,1 @@
+I am learning to code at freeCodeCamp. I am using this as my journal for reference. 
